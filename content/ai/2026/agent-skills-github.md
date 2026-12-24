@@ -1,123 +1,87 @@
 ---
-title: "100 repository GitHub per AI Agent Skills"
+title: "Le 34 competenze che conteranno di più nel 2032"
 date: 2026-12-20
 draft: false
-tags:
-  - AI
-  - Agent Skills
-  - GitHub
-  - Coding
-  - Code Review
-  - Startup
-categories:
-  - AI
-description: "I 100 repository GitHub più popolari nel mondo delle AI Agent Skills."
+tags: ["lavoro", "competenze", "intelligenza artificiale", "futuro"]
+categories: ["AI", "Informatica"]
+image: "/img/skills-that-matter-2032.jpeg"
+Description: "Le 34 competenze professionali da conoscere in vista del 2032, divise in quattro categorie secondo il grafico ispirato al Future of Jobs Report."
 ---
 
-La classifica raccoglie 100 repository GitHub legati alle AI Agent Skills, agli strumenti per agenti AI e ai workflow di sviluppo. I progetti sono ordinati per numero di stelle, secondo i dati pubblicati da Linkly.
+# Le 34 competenze che conteranno di più nel 2032
 
-#	Repository	⭐ Stars	Skill
-1	mattpocock/skills	353.062	53
-2	obra/superpowers	340.898	14
-3	DietrichGebert/ponytail	216.642	2
-4	anthropics/skills	209.897	17
-5	stablyai/orca	196.710	3
-6	nextlevelbuilder/ui-ux-pro-max-skill	165.723	1
-7	anthropics/claude-code	159.776	—
-8	Leonxlnx/taste-skill	131.369	13
-9	shadcn-ui/ui	131.054	1
-10	pbakaus/impeccable	128.546	1
-11	JuliusBrussee/caveman	127.669	20
-12	addyosmani/agent-skills	125.798	23
-13	browser-use/browser-use	123.929	1
-14	paperclipai/paperclip	123.120	—
-15	tt-a1i/archify	112.423	1
-16	heygen-com/hyperframes	110.599	27
-17	KnowifyLab/Understand-Anything	97.077	—
-18	career-ops-hq/career-ops	89.527	—
-19	cloudflare/security-audit-skill	89.010	1
-20	mvanhorn/last30days-skill	85.909	—
-21	ComposioHQ/awesome-claude-skills	81.921	—
-22	shanraisshan/claude-code-best-practice	74.096	—
-23	code-yeongyu/oh-my-openagent	71.598	—
-24	Nutlope/hallmark	71.502	1
-25	coreyhaines31/marketingskills	67.270	45
-26	ayghri/i-have-adhd	67.142	—
-27	emilkowalski/skills	66.836	18
-28	K-Dense-AI/scientific-agent-skills	61.023	—
-29	obsidianmd/obsidian-skills	59.343	3
-30	vercel-labs/agent-browser	56.560	1
-31	herdrdev/herdr	55.947	1
-32	sickn33/agentic-awesome-skills	52.149	—
-33	anthropics/claude-plugins-official	50.250	—
-34	vercel-labs/skills	44.311	1
-35	wshobson/agents	43.958	1
-36	mksglu/context-mode	42.906	—
-37	alchaincyf/nuwa-skill	40.802	—
-38	elementalsouls/Claude-BugHunter	39.713	—
-39	vercel-labs/agent-skills	36.126	9
-40	davila7/claude-code-templates	35.132	—
-41	zarazhangrui/frontend-slides	34.782	—
-42	feder-cr/Jobs_Applier_AI_Agent	32.892	—
-43	googleworkspace/cli	32.836	1
-44	alchaincyf/huashu-design	32.559	—
-45	vercel/turborepo	31.490	1
-46	alirezarezvani/claude-skills	31.446	—
-47	nanocoai/nanoclaw	31.321	—
-48	GoogleChrome/modern-web-guidance	31.204	1
-49	phuryn/pm-skills	28.855	—
-50	OthmanAdi/planning-with-files	28.686	—
-51	JimLiu/baoyu-skills	28.532	—
-52	Vincentwei1021/video-shotcraft	27.980	—
-53	google/elephant-goldfish-model	27.660	—
-54	titanwings/distilly	27.249	—
-55	latent-spaces/brag	24.542	—
-56	wanshuiyin/Auto-claude-code-research-in-sleep	21.072	—
-57	teng-lin/notebooklm-py	20.618	—
-58	nexu-io/openmotion	20.374	—
-59	greensock/gsap-skills	20.182	8
-60	larksuite/cli	18.442	28
-61	microsoft/playwright-cli	16.108	1
-62	yusufkaraaslan/Skill_Seekers	15.529	—
-63	Orchestra-Research/AI-Research-SKILLs	15.323	—
-64	NevaMind-AI/memU	14.683	—
-65	Jeffallan/claude-skills	12.751	—
-66	doorlessai/stickman-video-director	12.736	—
-67	SnailSploit/Claude-Red	12.724	—
-68	huggingface/skills	11.536	—
-69	Agents365-ai/drawio-skill	11.342	—
-70	anbeime/skill	10.594	—
-71	rehan-remade/universal-modder	10.247	—
-72	diet103/claude-code-infrastructure-showcase	10.058	—
-73	remotion-dev/skills	9.813	14
-74	kaankiziltug/logo-design-skill	9.674	—
-75	zenstory-ai/oh-story-claudecode	9.570	—
-76	revfactory/harness	9.475	—
-77	WenyuChiou/awesome-agentic-ai-zh	9.307	—
-78	alchaincyf/huashu-art-motion	8.909	—
-79	gosom/google-maps-scraper	8.851	—
-80	op7418/guizang-social-card-skill	8.577	—
-81	deanpeters/Product-Manager-Skills	8.423	—
-82	backnotprop/pstack	8.422	—
-83	Adkid-Zephyr/anti-defensive-writing-Skill	8.277	—
-84	DeadInternetStudios/100x-engineer-skill	8.079	—
-85	PleasePrompto/notebooklm-skill	7.810	—
-86	alchaincyf/darwin-skill	7.392	—
-87	internet-court/internet-court-skill	7.371	—
-88	antvis/Infographic	7.264	—
-89	epoko77-ai/im-not-ai	7.134	—
-90	QingYunA/answer-me-with-html	7.042	—
-91	czlonkowski/n8n-skills	6.823	—
-92	sergebulaev/linkedin-skills	6.687	—
-93	google/agents-cli	6.613	7
-94	nateherkai/scroll-craft	6.579	—
-95	browser-act/skills	6.463	1
-96	epiral/bb-browser	6.263	—
-97	zenstory-ai/drama-skills	6.012	—
-98	eugeniughelbur/obsidian-second-brain	5.738	—
-99	michael-denyer/pstack-claude	5.738	—
-100	zenbu-labs/terminal-browser	5.450	—
+Il lavoro cambia rapidamente: tecnologia, intelligenza artificiale e capacità umane stanno ridisegnando le competenze richieste. Questa sintesi raccoglie le 34 skill mostrate nel grafico, organizzate nelle quattro aree indicate.
 
-Le stelle sono quelle riportate da Linkly al 20 dicembre 2026. “—” indica che la classifica non riporta un numero di skill tracciate per quel repository. Non tutti i progetti sono raccolte di skill: alcuni sono tool, framework o plugin per agenti AI.
+![Le competenze che conteranno di più nel 2032](/img/skills-that-matter-2032.jpeg)
 
-Fonte: Linkly – Top Agent Skills Repositories.
+> **Nota sulla fonte:** l'immagine attribuisce i dati al *World Economic Forum – Future of Jobs Report 2027, Figure 3.13 (adapted)*. La classificazione qui sotto riprende le etichette visibili nel grafico; prima della pubblicazione è opportuno verificare la citazione bibliografica e l'edizione del rapporto.
+
+I link GitHub aprono una ricerca dei repository ordinati per numero di stelle: per competenze non strettamente software non esiste un unico progetto ufficiale né un conteggio di stelle rappresentativo.
+
+## Emerging Skills
+
+*Competenze oggi meno centrali, ma destinate a crescere.*
+
+| Skill | GitHub ⭐ | In breve |
+|---|---|---|
+| Autonomous systems | [Repository più popolari](https://github.com/search?q=Autonomous%20systems&type=repositories&s=stars&o=desc) | Progettare, integrare e gestire sistemi capaci di operare con un elevato grado di autonomia. |
+| Sustainable resource management | [Repository più popolari](https://github.com/search?q=Sustainable%20resource%20management&type=repositories&s=stars&o=desc) | Usare risorse, energia e materiali in modo efficiente, riducendo sprechi e impatto ambientale. |
+| Quality & risk management | [Repository più popolari](https://github.com/search?q=Quality%20%26%20risk%20management&type=repositories&s=stars&o=desc) | Prevenire problemi, valutare i rischi e mantenere qualità e affidabilità nei processi. |
+
+## Core Skills (2032)
+
+*Competenze centrali oggi e destinate ad aumentare d'importanza.*
+
+| Skill | GitHub ⭐ | In breve |
+|---|---|---|
+| Cybersecurity and networks | [Repository più popolari](https://github.com/search?q=Cybersecurity%20and%20networks&type=repositories&s=stars&o=desc) | Proteggere reti, dispositivi, dati e infrastrutture digitali. |
+| Technological literacy (excluding AI) | [Repository più popolari](https://github.com/search?q=Technological%20literacy%20%28excluding%20AI%29&type=repositories&s=stars&o=desc) | Comprendere e utilizzare con consapevolezza strumenti, piattaforme e tecnologie digitali. |
+| Business ethics & governance | [Repository più popolari](https://github.com/search?q=Business%20ethics%20%26%20governance&type=repositories&s=stars&o=desc) | Prendere decisioni responsabili e applicare regole, trasparenza e buone pratiche di governance. |
+| Talent management | [Repository più popolari](https://github.com/search?q=Talent%20management&type=repositories&s=stars&o=desc) | Valorizzare le persone, sviluppare competenze e favorire la crescita dei team. |
+| Motivation and self-awareness | [Repository più popolari](https://github.com/search?q=Motivation%20and%20self-awareness&type=repositories&s=stars&o=desc) | Riconoscere i propri punti di forza e mantenere motivazione e consapevolezza nel lavoro. |
+| Active listening and empathy | [Repository più popolari](https://github.com/search?q=Active%20listening%20and%20empathy&type=repositories&s=stars&o=desc) | Ascoltare con attenzione, comprendere gli altri e comunicare in modo empatico. |
+| AI literacy | [Repository più popolari](https://github.com/search?q=AI%20literacy&type=repositories&s=stars&o=desc) | Capire come funzionano gli strumenti di intelligenza artificiale, i loro limiti e i loro possibili utilizzi. |
+| AI, automation & data application | [Repository più popolari](https://github.com/search?q=AI%2C%20automation%20%26%20data%20application&type=repositories&s=stars&o=desc) | Applicare AI, automazione e analisi dei dati per migliorare attività e decisioni. |
+| Creative thinking | [Repository più popolari](https://github.com/search?q=Creative%20thinking&type=repositories&s=stars&o=desc) | Generare idee originali e trovare soluzioni nuove a problemi complessi. |
+| Curiosity and lifelong learning | [Repository più popolari](https://github.com/search?q=Curiosity%20and%20lifelong%20learning&type=repositories&s=stars&o=desc) | Coltivare curiosità e aggiornare continuamente conoscenze e capacità. |
+| Agility, flexibility and resilience | [Repository più popolari](https://github.com/search?q=Agility%2C%20flexibility%20and%20resilience&type=repositories&s=stars&o=desc) | Adattarsi al cambiamento, affrontare gli imprevisti e ripartire dalle difficoltà. |
+| Analytical and systems thinking | [Repository più popolari](https://github.com/search?q=Analytical%20and%20systems%20thinking&type=repositories&s=stars&o=desc) | Analizzare informazioni, riconoscere relazioni e comprendere problemi nel loro insieme. |
+| Collaboration | [Repository più popolari](https://github.com/search?q=Collaboration&type=repositories&s=stars&o=desc) | Lavorare efficacemente con persone, competenze e prospettive differenti. |
+| Leadership and social influence | [Repository più popolari](https://github.com/search?q=Leadership%20and%20social%20influence&type=repositories&s=stars&o=desc) | Guidare i gruppi, coinvolgere le persone e orientare positivamente le decisioni. |
+
+## Steady Skills
+
+*Competenze centrali, con un utilizzo previsto sostanzialmente stabile.*
+
+| Skill | GitHub ⭐ | In breve |
+|---|---|---|
+| Customer service & service orientation | [Repository più popolari](https://github.com/search?q=Customer%20service%20%26%20service%20orientation&type=repositories&s=stars&o=desc) | Comprendere le esigenze degli utenti e offrire un servizio utile, chiaro e affidabile. |
+| Attention to detail and dependability | [Repository più popolari](https://github.com/search?q=Attention%20to%20detail%20and%20dependability&type=repositories&s=stars&o=desc) | Lavorare con precisione, rispettare gli impegni e garantire continuità. |
+| Verbal & written communication | [Repository più popolari](https://github.com/search?q=Verbal%20%26%20written%20communication&type=repositories&s=stars&o=desc) | Esprimere idee e informazioni in modo comprensibile, sia a voce sia per iscritto. |
+
+## Out-of-focus Skills
+
+*Competenze meno centrali e senza una crescita prevista nell'utilizzo.*
+
+| Skill | GitHub ⭐ | In breve |
+|---|---|---|
+| Energy & environmental systems literacy | [Repository più popolari](https://github.com/search?q=Energy%20%26%20environmental%20systems%20literacy&type=repositories&s=stars&o=desc) | Comprendere i sistemi energetici e ambientali e il loro impatto. |
+| Energy & utilities management | [Repository più popolari](https://github.com/search?q=Energy%20%26%20utilities%20management&type=repositories&s=stars&o=desc) | Gestire consumi, servizi energetici e infrastrutture in modo efficiente. |
+| Assisting and caring | [Repository più popolari](https://github.com/search?q=Assisting%20and%20caring&type=repositories&s=stars&o=desc) | Fornire supporto pratico e assistenza alle persone. |
+| Handling material resources | [Repository più popolari](https://github.com/search?q=Handling%20material%20resources&type=repositories&s=stars&o=desc) | Gestire, movimentare e organizzare materiali e risorse fisiche. |
+| Constructing and installing | [Repository più popolari](https://github.com/search?q=Constructing%20and%20installing&type=repositories&s=stars&o=desc) | Realizzare, assemblare e installare strutture o componenti. |
+| Design and user experience | [Repository più popolari](https://github.com/search?q=Design%20and%20user%20experience&type=repositories&s=stars&o=desc) | Progettare prodotti e interfacce considerando bisogni e facilità d'uso. |
+| Math & statistical thinking | [Repository più popolari](https://github.com/search?q=Math%20%26%20statistical%20thinking&type=repositories&s=stars&o=desc) | Utilizzare matematica e statistica per interpretare dati e risolvere problemi. |
+| Marketing and media | [Repository più popolari](https://github.com/search?q=Marketing%20and%20media&type=repositories&s=stars&o=desc) | Comunicare prodotti e idee attraverso strategie di marketing e canali media. |
+| Programming | [Repository più popolari](https://github.com/search?q=Programming&type=repositories&s=stars&o=desc) | Scrivere, leggere e mantenere codice per realizzare applicazioni e strumenti digitali. |
+| Operating equipment & machinery | [Repository più popolari](https://github.com/search?q=Operating%20equipment%20%26%20machinery&type=repositories&s=stars&o=desc) | Utilizzare macchinari e attrezzature in modo corretto e sicuro. |
+| Mentoring and teaching | [Repository più popolari](https://github.com/search?q=Mentoring%20and%20teaching&type=repositories&s=stars&o=desc) | Trasmettere conoscenze, accompagnare l'apprendimento e supportare la crescita. |
+| Economic & financial literacy | [Repository più popolari](https://github.com/search?q=Economic%20%26%20financial%20literacy&type=repositories&s=stars&o=desc) | Comprendere concetti economici e finanziari utili alle decisioni quotidiane e professionali. |
+| Financial & operations management | [Repository più popolari](https://github.com/search?q=Financial%20%26%20operations%20management&type=repositories&s=stars&o=desc) | Pianificare risorse economiche e coordinare processi operativi. |
+| Multilingualism | [Repository più popolari](https://github.com/search?q=Multilingualism&type=repositories&s=stars&o=desc) | Comunicare in più lingue in contesti personali e professionali. |
+
+## In sintesi
+
+Il messaggio è chiaro: accanto alle competenze digitali e all'AI literacy, nel 2032 conteranno sempre di più pensiero analitico, creatività, adattabilità, collaborazione e capacità di continuare a imparare.
+
+*Fonte indicata nell'immagine: World Economic Forum, Future of Jobs Report 2027, Figure 3.13 (adapted).*

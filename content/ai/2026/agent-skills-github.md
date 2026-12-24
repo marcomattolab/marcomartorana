@@ -4,7 +4,7 @@ date: 2026-12-20
 draft: false
 tags: ["lavoro", "competenze", "intelligenza artificiale", "futuro"]
 categories: ["AI", "Informatica"]
-image: "/img/skills-that-matter-2032.jpeg"
+image: "/img/posts/skills-that-matter-2032.jpeg"
 Description: "Le 34 competenze professionali da conoscere in vista del 2032, divise in quattro categorie secondo il grafico ispirato al Future of Jobs Report."
 ---
 

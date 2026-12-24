@@ -1,11 +1,11 @@
 ---
-title: "Le 34 competenze che conteranno di più nel 2032"
-date: 2026-12-20
-draft: false
-tags: ["lavoro", "competenze", "intelligenza artificiale", "futuro"]
-categories: ["AI", "Informatica"]
+Title: "Le 34 competenze che conteranno di più nel 2032"
+Date: 2026-12-24
+Tags: ["lavoro", "competenze", "intelligenza artificiale", "futuro"]
+Categories: ["AI", "Informatica"]
 image: "/img/posts/skills-that-matter-2032.jpeg"
-Description: "Le 34 competenze professionali da conoscere in vista del 2032, divise in quattro categorie secondo il grafico ispirato al Future of Jobs Report."
+Description: "Studying for the AWS Certified AI Practitioner exam doesn't have to be boring. Meet the 'Who Wants to Be a Millionaire'-style quiz that turns 472 real AIF-C01 questions into a game — lifelines included."
+Draft: false
 ---
 
 # Le 34 competenze che conteranno di più nel 2032
